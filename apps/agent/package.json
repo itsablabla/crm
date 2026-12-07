@@ -19,7 +19,7 @@
 		"clean": "rm -rf .turbo .eve node_modules"
 	},
 	"dependencies": {
-		"@ai-sdk/openai-compatible": "^0.6.0",
+		"@ai-sdk/openai-compatible": "^3.0.100",
 		"@crm/auth": "workspace:*",
 		"@crm/db": "workspace:*",
 		"@crm/env": "workspace:*",
